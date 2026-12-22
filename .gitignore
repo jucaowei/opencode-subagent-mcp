@@ -1,0 +1,5 @@
+node_modules/
+backups/
+local-0.2.0-1/
+local-0.2.0-2/
+.DS_Store
